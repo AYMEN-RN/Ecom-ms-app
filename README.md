@@ -64,16 +64,16 @@ Démarrer les services dans cet ordre (dans des terminaux séparés) ; remplacer
 
 ```bash
 # 1. Découverte et configuration
-./mvnw -f discovery-service/pom.xml spring-boot:run     # http://localhost:8761
-./mvnw -f config-service/pom.xml spring-boot:run        # http://localhost:9999
+./mvnw.cmd -f discovery-service/pom.xml spring-boot:run     # http://localhost:8761
+./mvnw.cmd -f config-service/pom.xml spring-boot:run        # http://localhost:9999
 
 # 2. Services métier
-./mvnw -f customer-service/pom.xml spring-boot:run      # http://localhost:8081
-./mvnw -f inventory-service/pom.xml spring-boot:run     # http://localhost:8082
-./mvnw -f billing-service/pom.xml spring-boot:run       # http://localhost:8083
+./mvnw.cmd -f customer-service/pom.xml spring-boot:run      # http://localhost:8081
+./mvnw.cmd -f inventory-service/pom.xml spring-boot:run     # http://localhost:8082
+./mvnw.cmd -f billing-service/pom.xml spring-boot:run       # http://localhost:8083
 
 # 3. Passerelle
-./mvnw -f gateway-service/pom.xml spring-boot:run       # http://localhost:8888
+./mvnw.cmd -f gateway-service/pom.xml spring-boot:run       # http://localhost:8888
 ```
 
 ### Client Angular
@@ -85,6 +85,10 @@ npm start
 ```
 
 L'interface est disponible sur `http://localhost:4200` (pages Clients, Produits et Facture), avec un proxy de développement vers la gateway sur `http://localhost:8888`.
+
+# Capture de l'interface 
+![Diagramme de classes du réseau de neurones](screenshots/Screenshot 2026-12-18 234134.png)
+
 
 ## Points d'accès principaux
 
